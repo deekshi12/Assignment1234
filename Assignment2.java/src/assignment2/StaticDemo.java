@@ -1,0 +1,31 @@
+package assignment2;
+
+class Student {
+    static String college = "VTU";
+    String name;
+
+    Student(String n) {
+        name = n;
+    }
+
+    static void showCollege() {
+        System.out.println("College: " + college);
+    }
+
+    void display() {
+        System.out.println(name + " - " + college);
+    }
+}
+
+public class StaticDemo {
+    public static void main(String[] args) {
+
+        Student s1 = new Student("Pavan");
+        Student s2 = new Student("Rahul");
+
+        s1.display();
+        s2.display();
+
+        Student.showCollege();
+    }
+}
